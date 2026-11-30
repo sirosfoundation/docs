@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T06:27:05Z",
+  "generated": "2026-11-30T14:12:11Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
@@ -1748,6 +1748,9 @@
       "image": "ghcr.io/sirosfoundation/go-grc",
       "repo": "sirosfoundation/go-grc",
       "tags": [
+        "0.19",
+        "0.19.0",
+        "d6f1e70",
         "184f9d9",
         "e098cbb",
         "0.18",
