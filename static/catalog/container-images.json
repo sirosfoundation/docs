@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:17:57Z",
+  "generated": "2026-12-04T14:11:19Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
@@ -312,6 +312,7 @@
       "image": "ghcr.io/sirosfoundation/wallet-frontend",
       "repo": "sirosfoundation/wallet-frontend",
       "tags": [
+        "unstable-1da7605",
         "unstable-0d85973",
         "0.8.2",
         "unstable-cb68a4d",
