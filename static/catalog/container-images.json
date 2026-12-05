@@ -1,10 +1,18 @@
 {
-  "generated": "2026-12-04T22:08:52Z",
+  "generated": "2026-12-05T06:17:12Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
       "repo": "sirosfoundation/go-trust",
       "tags": [
+        "28458d3",
+        "0.31.1",
+        "6aa69e1",
+        "b49bd13",
+        "9a2c675",
+        "2e5793f",
+        "5a89784",
+        "3ae848d",
         "5562c8f",
         "f17bf40",
         "0.31",
