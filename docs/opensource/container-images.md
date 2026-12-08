@@ -29,13 +29,13 @@ https://developers.siros.org/catalog/container-images.json
 | `ghcr.io/sirosfoundation/vc/ui` | [sirosfoundation/vc](https://github.com/sirosfoundation/vc) | `v0.5.0-sirosid.4` | `dev-056efd6` | v0.5.0-sirosid.4, v0.5.0-sirosid.3, v0.5.0-sirosid.2, v0.5.0-sirosid.1 |
 | `ghcr.io/sirosfoundation/vc/verifier` | [sirosfoundation/vc](https://github.com/sirosfoundation/vc) | `0.8.0-sirosid.0` | `4e0ccf2` | 0.8.0-sirosid.0, 0.8.0-sirosid.0-arm64, 0.8.0-sirosid.0-amd64, 0.7.20-sirosid.4-amd64, 0.7.20-sirosid.3-amd64, 0.7.20-sirosid.1-amd64, 0.7.20-sirosid.2-amd64, 0.7.20-sirosid.0-amd64, 0.7.5-sirosid.0, 0.7.3-sirosid.0 |
 | `ghcr.io/sirosfoundation/go-spocp` | [sirosfoundation/go-spocp](https://github.com/sirosfoundation/go-spocp) | `0.1` | `e4d1845` | 0.1, 0.1.0 |
-| `ghcr.io/sirosfoundation/go-wallet-backend` | [sirosfoundation/go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend) | `0.25.5` | `5910229` | 0.25.5, 0.25.4, 0.25.3, 0.25.2, 0.25.1, 0.25, 0.25.0, 0.24, 0.24.0, 0.23 |
+| `ghcr.io/sirosfoundation/go-wallet-backend` | [sirosfoundation/go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend) | `0.25.5` | `2026554` | 0.25.5, 0.25.4, 0.25.3, 0.25.2, 0.25.1, 0.25, 0.25.0, 0.24, 0.24.0, 0.23 |
 | `ghcr.io/sirosfoundation/goff` | [sirosfoundation/goFF](https://github.com/sirosfoundation/goFF) | `0.1` | `d290f66` | 0.1, 0.1.0 |
 | `ghcr.io/sirosfoundation/facetec-api` | [sirosfoundation/facetec-api](https://github.com/sirosfoundation/facetec-api) | `0.17` | `967e85e` | 0.17, 0.17.0, 0.16.1, 0.16, 0.16.0, 0.15, 0.15.0, 0.14, 0.14.0, 0.13.1 |
 | `ghcr.io/sirosfoundation/go-invite-op` | [sirosfoundation/go-invite-op](https://github.com/sirosfoundation/go-invite-op) | - | `9965482` |  |
 | `ghcr.io/sirosfoundation/go-grc` | [sirosfoundation/go-grc](https://github.com/sirosfoundation/go-grc) | `0.19` | `d6f1e70` | 0.19, 0.19.0, 0.18, 0.18.0, 0.17, 0.17.0, 0.16.1, 0.16, 0.16.0, 0.15.1 |
-| `ghcr.io/sirosfoundation/registry-cli` | [sirosfoundation/registry-cli](https://github.com/sirosfoundation/registry-cli) | `0.20` | `1361347` | 0.20, 0.20.0, 0.19, 0.19.0, 0.18, 0.18.0, 0.17.1, 0.17, 0.17.0, 0.16 |
+| `ghcr.io/sirosfoundation/registry-cli` | [sirosfoundation/registry-cli](https://github.com/sirosfoundation/registry-cli) | `0.21` | `a05b6ea` | 0.21, 0.21.0, 0.20, 0.20.0, 0.19, 0.19.0, 0.18, 0.18.0, 0.17.1, 0.17 |
 | `ghcr.io/sirosfoundation/go-r2ps-service` | [sirosfoundation/go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service) | `0.1` | `45a5174` | 0.1, 0.1.0, 0.0, 0.0.1 |
 | `ghcr.io/sirosfoundation/mini-oidc` | [sirosfoundation/mini-oidc](https://github.com/sirosfoundation/mini-oidc) | `0.0.6` | `sha-ce7a04b` | 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2, 0.0, 0.0.1 |
 
-_Last updated: 2026-12-08T06:18:42Z_
+_Last updated: 2026-12-08T14:11:11Z_
