@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:22:08Z",
+  "generated": "2026-12-09T14:13:17Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
@@ -1861,6 +1861,9 @@
       "image": "ghcr.io/sirosfoundation/registry-cli",
       "repo": "sirosfoundation/registry-cli",
       "tags": [
+        "0.23",
+        "0.23.0",
+        "6917368",
         "443095a",
         "0.22",
         "0.22.0",

@@ -34,8 +34,8 @@ https://developers.siros.org/catalog/container-images.json
 | `ghcr.io/sirosfoundation/facetec-api` | [sirosfoundation/facetec-api](https://github.com/sirosfoundation/facetec-api) | `0.17` | `967e85e` | 0.17, 0.17.0, 0.16.1, 0.16, 0.16.0, 0.15, 0.15.0, 0.14, 0.14.0, 0.13.1 |
 | `ghcr.io/sirosfoundation/go-invite-op` | [sirosfoundation/go-invite-op](https://github.com/sirosfoundation/go-invite-op) | - | `9965482` |  |
 | `ghcr.io/sirosfoundation/go-grc` | [sirosfoundation/go-grc](https://github.com/sirosfoundation/go-grc) | `0.19` | `d6f1e70` | 0.19, 0.19.0, 0.18, 0.18.0, 0.17, 0.17.0, 0.16.1, 0.16, 0.16.0, 0.15.1 |
-| `ghcr.io/sirosfoundation/registry-cli` | [sirosfoundation/registry-cli](https://github.com/sirosfoundation/registry-cli) | `0.22` | `443095a` | 0.22, 0.22.0, 0.21, 0.21.0, 0.20, 0.20.0, 0.19, 0.19.0, 0.18, 0.18.0 |
+| `ghcr.io/sirosfoundation/registry-cli` | [sirosfoundation/registry-cli](https://github.com/sirosfoundation/registry-cli) | `0.23` | `6917368` | 0.23, 0.23.0, 0.22, 0.22.0, 0.21, 0.21.0, 0.20, 0.20.0, 0.19, 0.19.0 |
 | `ghcr.io/sirosfoundation/go-r2ps-service` | [sirosfoundation/go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service) | `0.1` | `45a5174` | 0.1, 0.1.0, 0.0, 0.0.1 |
 | `ghcr.io/sirosfoundation/mini-oidc` | [sirosfoundation/mini-oidc](https://github.com/sirosfoundation/mini-oidc) | `0.0.6` | `sha-ce7a04b` | 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2, 0.0, 0.0.1 |
 
-_Last updated: 2026-12-09T06:22:08Z_
+_Last updated: 2026-12-09T14:13:17Z_
