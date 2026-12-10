@@ -1,10 +1,17 @@
 {
-  "generated": "2026-12-10T06:22:31Z",
+  "generated": "2026-12-10T14:13:45Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
       "repo": "sirosfoundation/go-trust",
       "tags": [
+        "0.34",
+        "0.34.0",
+        "4c4692c",
+        "5871a9f",
+        "4dd7ad8",
+        "ab353b9",
+        "b302606",
         "23749f8",
         "0.33",
         "0.33.0",
@@ -1138,6 +1145,13 @@
       "image": "ghcr.io/sirosfoundation/go-wallet-backend",
       "repo": "sirosfoundation/go-wallet-backend",
       "tags": [
+        "c962842",
+        "44eda8d",
+        "50368a4",
+        "0.26.1",
+        "4c3f4b5",
+        "f72f1c4",
+        "cce43b9",
         "725ee91",
         "f3b4dce",
         "33c5b88",
