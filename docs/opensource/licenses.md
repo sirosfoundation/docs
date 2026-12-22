@@ -22,29 +22,29 @@ https://developers.siros.org/catalog/license-inventory.json
 ```
 :::
 
-**29** repositories scanned · **3616** unique packages · **65** license types · **84** unresolved
+**29** repositories scanned · **3626** unique packages · **66** license types · **84** unresolved
 
 ## Policy Compliance
 
 | Category | Packages | Description |
 |----------|--------:|-------------|
-| allowed | 3257 | |
-| ci-only | 116 | |
+| allowed | 3263 | |
+| ci-only | 118 | |
 | unclassified | 105 | |
 | build-only | 87 | |
 | test-only | 31 | |
-| weak-copyleft | 18 | |
+| weak-copyleft | 20 | |
 | documentation | 2 | |
 
-License policy overrides applied: **684** · Dual-license selections: **555**
+License policy overrides applied: **686** · Dual-license selections: **555**
 
 ## License Summary
 
 | License | Category | Unique Packages | Total Usages |
 |---------|----------|---------------:|-------------:|
-| MIT | allowed | 1364 | 2710 |
+| MIT | allowed | 1364 | 2711 |
 | Apache-2.0 | allowed | 658 | 1194 |
-| BSD-2-Clause | allowed | 96 | 204 |
+| BSD-2-Clause | allowed | 97 | 205 |
 | BSD-3-Clause | allowed | 89 | 204 |
 | MPL-2.0 | build-only | 31 | 92 |
 | ISC | allowed | 43 | 86 |
@@ -61,6 +61,7 @@ License policy overrides applied: **684** · Dual-license selections: **555**
 | CC0-1.0 AND MIT | allowed | 5 | 7 |
 | 0BSD | allowed | 1 | 6 |
 | MIT AND BSD-3-Clause AND ISC | allowed | 1 | 6 |
+| EUPL-1.2 | weak-copyleft | 2 | 6 |
 | BSD-3-Clause AND Apache-2.0 AND MIT | allowed | 1 | 6 |
 | EPL-2.0 | test-only | 6 | 6 |
 | bsd-3-clause | unclassified | 6 | 6 |
@@ -69,77 +70,77 @@ License policy overrides applied: **684** · Dual-license selections: **555**
 | MIT-0 | allowed | 3 | 5 |
 | CC0-1.0 | allowed | 4 | 5 |
 | BSD-2-Clause AND BSD-2-Clause-Views | allowed | 2 | 5 |
-| EUPL-1.2 | weak-copyleft | 1 | 5 |
 | MIT OR Apache-2.0 OR LGPL-2.1-or-later | allowed | 1 | 5 |
 | Apache-2.0 WITH LLVM-exception | allowed | 4 | 4 |
-| MIT AND Apache-2.0 | allowed | 1 | 3 |
 | MIT AND BSD-3-Clause | allowed | 1 | 3 |
+| MIT AND Apache-2.0 | allowed | 1 | 3 |
 | MIT OR Apache-2.0 OR BSD-1-Clause | allowed | 1 | 3 |
 | CDLA-Permissive-2.0 | allowed | 1 | 2 |
-| Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT | allowed | 1 | 2 |
 | Apache-2.0 AND CC-BY-SA-4.0 | documentation | 1 | 2 |
+| Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT | allowed | 1 | 2 |
 | apache-2.0 | unclassified | 2 | 2 |
 | mpl-2.0 | unclassified | 2 | 2 |
-| Apache-2.0 AND LGPL-3.0-or-later AND MIT | build-only | 1 | 2 |
-| OFL-1.1 | unclassified | 1 | 2 |
 | LicenseRef-scancode-unicode AND MIT | allowed | 2 | 2 |
 | Python-2.0 | allowed | 1 | 2 |
+| OFL-1.1 | unclassified | 1 | 2 |
+| Apache-2.0 AND LGPL-3.0-or-later AND MIT | build-only | 1 | 2 |
 | Apache-2.0 AND BSD-2-Clause | allowed | 1 | 2 |
 | Apache-2.0 AND BSD-2-Clause AND CC0-1.0 AND ISC AND MIT | allowed | 1 | 1 |
 | Apache-2.0 AND CC-BY-3.0 AND MIT | allowed | 1 | 1 |
 | MIT AND BSL-1.0 AND Unlicense | allowed | 1 | 1 |
 | Apache-2.0 AND ISC | allowed | 1 | 1 |
-| MPL-1.1 | build-only | 1 | 1 |
-| CDDL-1.0 | build-only | 1 | 1 |
-| Apache-2.0 AND CC0-1.0 | allowed | 1 | 1 |
-| LicenseRef-scancode-jdom | allowed | 1 | 1 |
-| Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND Elastic-2.0 AND LicenseRef-scancode-public-domain AND MIT AND bzip2-1.0.6 | build-only | 1 | 1 |
 | LGPL-2.1 | build-only | 1 | 1 |
-| LicenseRef-scancode-public-domain | allowed | 1 | 1 |
-| Apache-2.0 AND LicenseRef-scancode-public-domain AND bzip2-1.0.6 | allowed | 1 | 1 |
-| EPL-1.0 | test-only | 1 | 1 |
+| CDDL-1.0 | build-only | 1 | 1 |
 | CDDL-1.1 | build-only | 1 | 1 |
 | Apache-2.0 OR (Apache-2.0 AND LGPL-2.1 AND LGPL-2.1-or-later) OR (Apache-2.0 AND LGPL-2.1) OR (Apache-2.0 AND LGPL-2.1-or-later) OR (LGPL-2.1 AND LGPL-2.1-or-later) | weak-copyleft | 1 | 1 |
+| EPL-1.0 | test-only | 1 | 1 |
+| Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND Elastic-2.0 AND LicenseRef-scancode-public-domain AND MIT AND bzip2-1.0.6 | build-only | 1 | 1 |
+| Apache-2.0 AND LicenseRef-scancode-public-domain AND bzip2-1.0.6 | allowed | 1 | 1 |
+| LicenseRef-scancode-public-domain | allowed | 1 | 1 |
+| MPL-1.1 | build-only | 1 | 1 |
+| Apache-2.0 AND CC0-1.0 | allowed | 1 | 1 |
+| LicenseRef-scancode-jdom | allowed | 1 | 1 |
 | Apache-2.0 OR BSL-1.0 | allowed | 1 | 1 |
+| BSD-2-Clause AND Apache-2.0 | allowed | 1 | 1 |
 | BSD-2-Clause-Views | allowed | 1 | 1 |
 | BSD-2-Clause AND BSD-3-Clause | allowed | 1 | 1 |
 | MIT AND Zlib | allowed | 1 | 1 |
-| CC-BY-4.0 | documentation | 1 | 1 |
 | (MIT AND Zlib) | allowed | 1 | 1 |
 | AFL-2.1 AND AFL-3.0 AND BSD-3-Clause | allowed | 1 | 1 |
+| CC-BY-4.0 | documentation | 1 | 1 |
 
 ## Per-Repository Breakdown
 
 | Repository | Dependencies | Licenses |
 |------------|------------:|----------|
-| [browser-log](https://github.com/sirosfoundation/browser-log) | 276 | MIT (219), Apache-2.0 (24), MPL-2.0 (12), BSD-2-Clause (7), ISC (6), MIT-0 (2), BSD-3-Clause (2), CC0-1.0 (1), BlueOak-1.0.0 (1), 0BSD (1), Apache-2.0 AND BSD-2-Clause AND CC0-1.0 AND ISC AND MIT (1) |
-| [dc-api](https://github.com/sirosfoundation/dc-api) | 143 | MIT (101), Apache-2.0 (24), MPL-2.0 (12), ISC (2), BSD-2-Clause (2), BSD-3-Clause (1), 0BSD (1) |
-| [facetec-api](https://github.com/sirosfoundation/facetec-api) | 67 | MIT (34), Apache-2.0 (13), BSD-2-Clause (5), BSD-3-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), Apache-2.0 AND BSD-3-Clause (2), NOASSERTION (1), Apache-2.0 AND MIT (1), BSD-2-Clause AND BSD-2-Clause-Views (1), MIT AND BSD-3-Clause AND ISC (1), LGPL-3.0 (1) |
-| [g119612](https://github.com/sirosfoundation/g119612) | 38 | MIT (17), BSD-2-Clause (8), Apache-2.0 (4), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), BSD-3-Clause (2), Apache-2.0 AND MIT (1), Apache-2.0 AND BSD-3-Clause (1), MIT AND BSD-3-Clause AND ISC (1), EUPL-1.2 (1) |
-| [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil) | 30 | MIT (11), BSD-2-Clause (5), BSD-3-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), EUPL-1.2 (2), Apache-2.0 AND MIT (1), Apache-2.0 (1), LGPL-3.0 (1) |
-| [go-grc](https://github.com/sirosfoundation/go-grc) | 33 | MIT (12), Apache-2.0 (7), BSD-3-Clause (7), BSD-2-Clause (3), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (1), ISC (1), Apache-2.0 AND BSD-3-Clause (1), LGPL-3.0 (1) |
-| [go-invite-op](https://github.com/sirosfoundation/go-invite-op) | 135 | MIT (80), Apache-2.0 (18), MPL-2.0 (12), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (8), BSD-3-Clause (7), ISC (3), BSD-2-Clause (3), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND MIT (1), Apache-2.0 AND BSD-3-Clause (1), LGPL-3.0 (1) |
+| [browser-log](https://github.com/sirosfoundation/browser-log) | 276 | MIT (219), Apache-2.0 (24), MPL-2.0 (12), BSD-2-Clause (7), ISC (6), BSD-3-Clause (2), MIT-0 (2), Apache-2.0 AND BSD-2-Clause AND CC0-1.0 AND ISC AND MIT (1), CC0-1.0 (1), BlueOak-1.0.0 (1), 0BSD (1) |
+| [dc-api](https://github.com/sirosfoundation/dc-api) | 143 | MIT (101), Apache-2.0 (24), MPL-2.0 (12), ISC (2), BSD-2-Clause (2), 0BSD (1), BSD-3-Clause (1) |
+| [facetec-api](https://github.com/sirosfoundation/facetec-api) | 67 | MIT (34), Apache-2.0 (13), BSD-3-Clause (5), BSD-2-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), Apache-2.0 AND BSD-3-Clause (2), MIT AND BSD-3-Clause AND ISC (1), BSD-2-Clause AND BSD-2-Clause-Views (1), NOASSERTION (1), Apache-2.0 AND MIT (1), LGPL-3.0 (1) |
+| [g119612](https://github.com/sirosfoundation/g119612) | 38 | MIT (17), BSD-2-Clause (8), Apache-2.0 (4), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), BSD-3-Clause (2), MIT AND BSD-3-Clause AND ISC (1), EUPL-1.2 (1), Apache-2.0 AND MIT (1), Apache-2.0 AND BSD-3-Clause (1) |
+| [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil) | 31 | MIT (12), BSD-2-Clause (5), BSD-3-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), EUPL-1.2 (2), Apache-2.0 AND MIT (1), Apache-2.0 (1), LGPL-3.0 (1) |
+| [go-grc](https://github.com/sirosfoundation/go-grc) | 33 | MIT (12), BSD-3-Clause (7), Apache-2.0 (7), BSD-2-Clause (3), ISC (1), Apache-2.0 AND BSD-3-Clause (1), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (1), LGPL-3.0 (1) |
+| [go-invite-op](https://github.com/sirosfoundation/go-invite-op) | 135 | MIT (80), Apache-2.0 (18), MPL-2.0 (12), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (8), BSD-3-Clause (7), ISC (3), BSD-2-Clause (3), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND BSD-3-Clause (1), Apache-2.0 AND MIT (1), LGPL-3.0 (1) |
 | [go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service) | 49 | MIT (21), Apache-2.0 (8), BSD-3-Clause (6), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), BSD-2-Clause (4), Apache-2.0 AND BSD-3-Clause (2), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND MIT (1), LGPL-3.0 (1) |
 | [go-spocp](https://github.com/sirosfoundation/go-spocp) | 19 | MIT (13), BSD-2-Clause (3), Apache-2.0 (1), BSD-3-Clause (1), LGPL-3.0 (1) |
 | [go-tokenauth](https://github.com/sirosfoundation/go-tokenauth) | 45 | MIT (26), Apache-2.0 (8), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), BSD-3-Clause (2), BSD-2-Clause (2), Apache-2.0 AND BSD-3-Clause (1), LGPL-3.0 (1) |
-| [go-trust](https://github.com/sirosfoundation/go-trust) | 140 | MIT (60), Apache-2.0 (28), BSD-3-Clause (18), BSD-2-Clause (16), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), Apache-2.0 AND BSD-3-Clause (2), MIT AND Apache-2.0 (1), MPL-2.0 (1), NOASSERTION (1), MIT AND BSD-3-Clause AND ISC (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND MIT (1), Apache-2.0 AND CC-BY-3.0 AND MIT (1), EUPL-1.2 (1), ISC (1), MIT AND BSD-3-Clause (1), LGPL-3.0 (1) |
-| [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend) | 108 | MIT (43), Apache-2.0 (22), BSD-3-Clause (14), BSD-2-Clause (14), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), Apache-2.0 AND BSD-3-Clause (2), MIT AND Apache-2.0 (1), EUPL-1.2 (1), MIT AND BSL-1.0 AND Unlicense (1), MPL-2.0 (1), BSD-2-Clause AND BSD-2-Clause-Views (1), MIT AND BSD-3-Clause AND ISC (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause (1), LGPL-3.0 (1) |
-| [go-wmp](https://github.com/sirosfoundation/go-wmp) | 21 | MIT (8), BSD-2-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), Apache-2.0 (2), BSD-3-Clause (2), LGPL-3.0 (1) |
+| [go-trust](https://github.com/sirosfoundation/go-trust) | 141 | MIT (60), Apache-2.0 (28), BSD-3-Clause (18), BSD-2-Clause (16), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), Apache-2.0 AND BSD-3-Clause (2), EUPL-1.2 (2), MIT AND BSD-3-Clause (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause AND ISC (1), ISC (1), MIT AND Apache-2.0 (1), NOASSERTION (1), MPL-2.0 (1), Apache-2.0 AND CC-BY-3.0 AND MIT (1), LGPL-3.0 (1) |
+| [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend) | 108 | MIT (43), Apache-2.0 (22), BSD-2-Clause (14), BSD-3-Clause (14), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), Apache-2.0 AND BSD-3-Clause (2), BSD-3-Clause AND Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause AND ISC (1), BSD-2-Clause AND BSD-2-Clause-Views (1), EUPL-1.2 (1), MIT AND BSD-3-Clause (1), MPL-2.0 (1), MIT AND BSL-1.0 AND Unlicense (1), MIT AND Apache-2.0 (1), LGPL-3.0 (1) |
+| [go-wmp](https://github.com/sirosfoundation/go-wmp) | 21 | MIT (8), BSD-2-Clause (5), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (3), BSD-3-Clause (2), Apache-2.0 (2), LGPL-3.0 (1) |
 | [goFF](https://github.com/sirosfoundation/goFF) | 32 | MIT (14), BSD-2-Clause (6), Apache-2.0 (4), BSD-3-Clause (4), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (2), ISC (1), LGPL-3.0 (1) |
 | [goxmldsig](https://github.com/sirosfoundation/goxmldsig) | 17 | MIT (7), Apache-2.0 (4), BSD-2-Clause (3), BSD-3-Clause (2), ISC (1) |
 | [mini-oidc](https://github.com/sirosfoundation/mini-oidc) | 18 | MIT (9), Apache-2.0 (6), Apache-2.0 AND BSD-3-Clause (1), LGPL-3.0 (1), BSD-2-Clause (1) |
-| [r2ps-client](https://github.com/sirosfoundation/r2ps-client) | 209 | MIT (126), Apache-2.0 (52), Unicode-3.0 (18), BSD-3-Clause (3), CDLA-Permissive-2.0 (2), ISC (2), Apache-2.0 AND ISC (1), MIT OR Apache-2.0 OR BSD-1-Clause (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1), LGPL-3.0 (1), NOASSERTION (1), BSD-2-Clause (1) |
-| [registry-cli](https://github.com/sirosfoundation/registry-cli) | 43 | MIT (16), BSD-3-Clause (12), Apache-2.0 (6), BSD-2-Clause (5), Apache-2.0 AND BSD-3-Clause (1), ISC (1), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (1), LGPL-3.0 (1) |
-| [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin) | 911 | Apache-2.0 (615), MIT (182), BSD-3-Clause (30), NOASSERTION (28), BSD-2-Clause (13), LicenseRef-bad-non-standard (10), MPL-2.0 (9), EPL-2.0 (6), MIT OR Apache-2.0 OR LGPL-2.1-or-later (2), Unicode-3.0 (1), MPL-1.1 (1), CC0-1.0 (1), CDDL-1.0 (1), Apache-2.0 AND BSD-3-Clause (1), Apache-2.0 AND CC0-1.0 (1), LicenseRef-scancode-jdom (1), Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND Elastic-2.0 AND LicenseRef-scancode-public-domain AND MIT AND bzip2-1.0.6 (1), LGPL-2.1 (1), LicenseRef-scancode-public-domain (1), Apache-2.0 AND LicenseRef-scancode-public-domain AND bzip2-1.0.6 (1), EPL-1.0 (1), Apache-2.0 AND MIT (1), CDDL-1.1 (1), Apache-2.0 OR (Apache-2.0 AND LGPL-2.1 AND LGPL-2.1-or-later) OR (Apache-2.0 AND LGPL-2.1) OR (Apache-2.0 AND LGPL-2.1-or-later) OR (LGPL-2.1 AND LGPL-2.1-or-later) (1), LGPL-3.0 (1) |
-| [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift) | 27 | MIT (14), NOASSERTION (7), BSD-2-Clause (4), Apache-2.0 (1), LGPL-3.0 (1) |
-| [siros-set](https://github.com/sirosfoundation/siros-set) | 135 | MIT (75), Apache-2.0 (49), BSD-3-Clause (5), BSD-2-Clause (3), Apache-2.0 AND BSD-3-Clause (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1), MIT OR Apache-2.0 OR BSD-1-Clause (1) |
-| [siros-status-service](https://github.com/sirosfoundation/siros-status-service) | 256 | MIT (119), Apache-2.0 (68), Unicode-3.0 (18), BSD-3-Clause (12), BSD-2-Clause (8), NOASSERTION (7), Apache-2.0 AND BSD-3-Clause (6), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), Apache-2.0 WITH LLVM-exception (4), Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause AND ISC (1), Apache-2.0 AND CC-BY-SA-4.0 (1), MIT OR Apache-2.0 OR BSD-1-Clause (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1), Apache-2.0 OR BSL-1.0 (1), LGPL-3.0 (1) |
-| [siros-vc](https://github.com/sirosfoundation/siros-vc) | 228 | MIT (96), Apache-2.0 (57), BSD-3-Clause (27), BSD-2-Clause (15), Apache-2.0 AND BSD-3-Clause (13), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), MPL-2.0 (2), ISC (2), BSD-2-Clause-Views (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause AND ISC (1), MIT-0 (1), BSD-2-Clause AND BSD-2-Clause-Views (1), MIT AND BSD-3-Clause (1), Apache-2.0 AND CC-BY-SA-4.0 (1), Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT (1), MIT AND Apache-2.0 (1), Apache-2.0 AND MIT (1), NOASSERTION (1), LGPL-3.0 (1) |
+| [r2ps-client](https://github.com/sirosfoundation/r2ps-client) | 209 | MIT (126), Apache-2.0 (52), Unicode-3.0 (18), BSD-3-Clause (3), ISC (2), CDLA-Permissive-2.0 (2), MIT OR Apache-2.0 OR BSD-1-Clause (1), Apache-2.0 AND ISC (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1), LGPL-3.0 (1), NOASSERTION (1), BSD-2-Clause (1) |
+| [registry-cli](https://github.com/sirosfoundation/registry-cli) | 43 | MIT (16), BSD-3-Clause (12), Apache-2.0 (6), BSD-2-Clause (5), Apache-2.0 AND BSD-3-Clause (1), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (1), ISC (1), LGPL-3.0 (1) |
+| [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin) | 911 | Apache-2.0 (615), MIT (182), BSD-3-Clause (30), NOASSERTION (28), BSD-2-Clause (13), LicenseRef-bad-non-standard (10), MPL-2.0 (9), EPL-2.0 (6), MIT OR Apache-2.0 OR LGPL-2.1-or-later (2), LGPL-2.1 (1), CC0-1.0 (1), CDDL-1.0 (1), CDDL-1.1 (1), Apache-2.0 OR (Apache-2.0 AND LGPL-2.1 AND LGPL-2.1-or-later) OR (Apache-2.0 AND LGPL-2.1) OR (Apache-2.0 AND LGPL-2.1-or-later) OR (LGPL-2.1 AND LGPL-2.1-or-later) (1), EPL-1.0 (1), Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND Elastic-2.0 AND LicenseRef-scancode-public-domain AND MIT AND bzip2-1.0.6 (1), Apache-2.0 AND LicenseRef-scancode-public-domain AND bzip2-1.0.6 (1), Unicode-3.0 (1), LicenseRef-scancode-public-domain (1), MPL-1.1 (1), Apache-2.0 AND MIT (1), Apache-2.0 AND CC0-1.0 (1), Apache-2.0 AND BSD-3-Clause (1), LicenseRef-scancode-jdom (1), LGPL-3.0 (1) |
+| [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift) | 27 | MIT (14), NOASSERTION (7), BSD-2-Clause (4), LGPL-3.0 (1), Apache-2.0 (1) |
+| [siros-set](https://github.com/sirosfoundation/siros-set) | 135 | MIT (75), Apache-2.0 (49), BSD-3-Clause (5), BSD-2-Clause (3), Apache-2.0 AND BSD-3-Clause (1), MIT OR Apache-2.0 OR BSD-1-Clause (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1) |
+| [siros-status-service](https://github.com/sirosfoundation/siros-status-service) | 256 | MIT (119), Apache-2.0 (68), Unicode-3.0 (18), BSD-3-Clause (12), BSD-2-Clause (8), NOASSERTION (7), Apache-2.0 AND BSD-3-Clause (6), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (5), Apache-2.0 WITH LLVM-exception (4), Apache-2.0 AND CC-BY-SA-4.0 (1), Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT (1), Apache-2.0 AND MIT (1), MIT AND BSD-3-Clause AND ISC (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), LGPL-3.0 (1), MIT OR Apache-2.0 OR BSD-1-Clause (1), MIT OR Apache-2.0 OR LGPL-2.1-or-later (1), Apache-2.0 OR BSL-1.0 (1) |
+| [siros-vc](https://github.com/sirosfoundation/siros-vc) | 230 | MIT (96), Apache-2.0 (57), BSD-3-Clause (27), BSD-2-Clause (16), Apache-2.0 AND BSD-3-Clause (13), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (4), ISC (2), MPL-2.0 (2), Apache-2.0 AND LicenseRef-scancode-dco-1.1 AND MIT (1), MIT-0 (1), BSD-2-Clause AND BSD-2-Clause-Views (1), MIT AND Apache-2.0 (1), BSD-2-Clause AND Apache-2.0 (1), MIT AND BSD-3-Clause (1), BSD-2-Clause-Views (1), MIT AND BSD-3-Clause AND ISC (1), Apache-2.0 AND MIT (1), BSD-3-Clause AND Apache-2.0 AND MIT (1), Apache-2.0 AND CC-BY-SA-4.0 (1), LGPL-3.0 (1), NOASSERTION (1) |
 | [siros-verifier-app](https://github.com/sirosfoundation/siros-verifier-app) | 70 | NOASSERTION (39), mit (9), MIT (8), bsd-3-clause (6), BSD-2-Clause (2), apache-2.0 (2), mpl-2.0 (2), Apache-2.0 (1), LGPL-3.0 (1) |
 | [siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | 33 | MIT (15), BSD-2-Clause (7), Apache-2.0 (6), BSD-3-Clause (3), BSD-3-Clause AND LicenseRef-scancode-google-patent-license-golang (1), LGPL-3.0 (1) |
 | [vc](https://github.com/sirosfoundation/vc) | 1 | BSD-2-Clause (1) |
-| [wallet-companion](https://github.com/sirosfoundation/wallet-companion) | 649 | MIT (459), Apache-2.0 (68), ISC (30), BSD-2-Clause (28), MPL-2.0 (18), LGPL-3.0-or-later (10), BSD-3-Clause (9), CC0-1.0 AND MIT (5), Apache-2.0 AND LGPL-3.0-or-later (3), BlueOak-1.0.0 (3), CC0-1.0 (2), MIT-0 (2), Apache-2.0 AND MIT (2), Apache-2.0 AND LGPL-3.0-or-later AND MIT (1), BSD-2-Clause AND BSD-2-Clause-Views (1), ISC AND MIT (1), OFL-1.1 (1), LicenseRef-scancode-unicode AND MIT (1), 0BSD (1), BSD-2-Clause AND BSD-3-Clause (1), MIT AND Zlib (1), Python-2.0 (1), LGPL-3.0 (1) |
-| [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend) | 1058 | MIT (842), Apache-2.0 (73), ISC (35), BSD-2-Clause (28), BSD-3-Clause (23), MPL-2.0 (13), LGPL-3.0-or-later (10), BlueOak-1.0.0 (9), ISC AND MIT (4), Apache-2.0 AND LGPL-3.0-or-later (3), 0BSD (2), Apache-2.0 AND BSD-2-Clause (2), CC0-1.0 AND MIT (2), CC-BY-4.0 (1), NOASSERTION (1), Python-2.0 (1), Apache-2.0 AND LGPL-3.0-or-later AND MIT (1), Apache-2.0 AND MIT (1), LicenseRef-scancode-unicode AND MIT (1), OFL-1.1 (1), BSD-2-Clause AND BSD-2-Clause-Views (1), (MIT AND Zlib) (1), AFL-2.1 AND AFL-3.0 AND BSD-3-Clause (1), CC0-1.0 (1), LGPL-3.0 (1) |
+| [wallet-companion](https://github.com/sirosfoundation/wallet-companion) | 649 | MIT (459), Apache-2.0 (68), ISC (30), BSD-2-Clause (28), MPL-2.0 (18), LGPL-3.0-or-later (10), BSD-3-Clause (9), CC0-1.0 AND MIT (5), Apache-2.0 AND LGPL-3.0-or-later (3), BlueOak-1.0.0 (3), CC0-1.0 (2), Apache-2.0 AND MIT (2), MIT-0 (2), 0BSD (1), BSD-2-Clause AND BSD-3-Clause (1), LicenseRef-scancode-unicode AND MIT (1), Python-2.0 (1), ISC AND MIT (1), MIT AND Zlib (1), OFL-1.1 (1), BSD-2-Clause AND BSD-2-Clause-Views (1), Apache-2.0 AND LGPL-3.0-or-later AND MIT (1), LGPL-3.0 (1) |
+| [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend) | 1058 | MIT (842), Apache-2.0 (73), ISC (35), BSD-2-Clause (28), BSD-3-Clause (23), MPL-2.0 (13), LGPL-3.0-or-later (10), BlueOak-1.0.0 (9), ISC AND MIT (4), Apache-2.0 AND LGPL-3.0-or-later (3), Apache-2.0 AND BSD-2-Clause (2), CC0-1.0 AND MIT (2), 0BSD (2), OFL-1.1 (1), Python-2.0 (1), Apache-2.0 AND LGPL-3.0-or-later AND MIT (1), Apache-2.0 AND MIT (1), NOASSERTION (1), (MIT AND Zlib) (1), LicenseRef-scancode-unicode AND MIT (1), BSD-2-Clause AND BSD-2-Clause-Views (1), AFL-2.1 AND AFL-3.0 AND BSD-3-Clause (1), CC0-1.0 (1), CC-BY-4.0 (1), LGPL-3.0 (1) |
 | [wmp-js](https://github.com/sirosfoundation/wmp-js) | 127 | MIT (83), Apache-2.0 (24), MPL-2.0 (12), BSD-3-Clause (2), BSD-2-Clause (2), ISC AND MIT (1), ISC (1), 0BSD (1), LGPL-3.0 (1) |
 
 ## Packages Requiring Review
@@ -148,14 +149,16 @@ The following packages do not fall into the **allowed** category and may require
 additional review. Each entry shows which repositories pull in the dependency,
 enabling audit of the dependency graph.
 
-### weak-copyleft (18 packages)
+### weak-copyleft (20 packages)
 
 | Package | Version | License | Source | Repositories | Reason |
 |---------|---------|---------|--------|--------------|--------|
 | axe-core | 4.14.1 | MPL-2.0 | sbom | [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend/network/dependencies) |  |
+| github.com/gematik/zero-lab/go/bpx509 | v1.0.0 | EUPL-1.2 | sbom | [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
 | github.com/gematik/zero-lab/go/brainpool | v1.1.0 | EUPL-1.2 | sbom | [g119612](https://github.com/sirosfoundation/g119612/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
-| github.com/gematik/zero-lab/go/brainpool | v1.4.1 | EUPL-1.2 | sbom | [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies), [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
+| github.com/gematik/zero-lab/go/brainpool | v1.4.1 | EUPL-1.2 | sbom | [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
 | github.com/gematik/zero-lab/go/brainpool | v1.0.1 | EUPL-1.2 | sbom | [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
+| github.com/gematik/zero-lab/go/brainpool | v1.6.0 | EUPL-1.2 | sbom | [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
 | github.com/gematik/zero-lab/go/brainpool | v1.4.2 | EUPL-1.2 | sbom | [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend/network/dependencies) | Repository root LICENSE is EUPL-1.2 |
 | github.com/go-sql-driver/mysql | v1.11.0 | MPL-2.0 | sbom | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) |  |
 | github.com/hashicorp/go-uuid | v1.0.4 | MPL-2.0 | sbom | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) |  |
@@ -392,30 +395,31 @@ enabling audit of the dependency graph.
 | io.mockk:mockk-dsl-jvm | 1.13.13 | Apache-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | MockK — test dependency |
 | io.mockk:mockk-jvm | 1.13.13 | Apache-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | MockK — test dependency |
 | junit:junit | 4.13.2 | EPL-1.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) |  |
-| org.junit.jupiter:junit-jupiter | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter | 5.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
-| org.junit.jupiter:junit-jupiter-api | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
+| org.junit.jupiter:junit-jupiter | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter-api | 5.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
+| org.junit.jupiter:junit-jupiter-api | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter-engine | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter-engine | 5.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter-params | 5.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.jupiter:junit-jupiter-params | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
-| org.junit.platform:junit-platform-commons | 1.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.platform:junit-platform-commons | 1.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
-| org.junit.platform:junit-platform-engine | 1.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
+| org.junit.platform:junit-platform-commons | 1.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.platform:junit-platform-engine | 1.8.2 | EPL-2.0 | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
+| org.junit.platform:junit-platform-engine | 1.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.platform:junit-platform-launcher | 1.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit.vintage:junit-vintage-engine | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit:junit-bom | 5.14.5 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 | org.junit:junit-bom | 5.8.2 | LicenseRef-bad-non-standard | sbom | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | JUnit — EPL-2.0, test-only |
 
-### ci-only (116 packages)
+### ci-only (118 packages)
 
 | Package | Version | License | Source | Repositories | Reason |
 |---------|---------|---------|--------|--------------|--------|
-| SonarSource/sonarqube-scan-action | 8.*.* | LGPL-3.0 | policy-override | [facetec-api](https://github.com/sirosfoundation/facetec-api/network/dependencies), [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies), [go-grc](https://github.com/sirosfoundation/go-grc/network/dependencies), [go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service/network/dependencies), [go-tokenauth](https://github.com/sirosfoundation/go-tokenauth/network/dependencies), [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies), [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend/network/dependencies), [go-wmp](https://github.com/sirosfoundation/go-wmp/network/dependencies), [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies), [wmp-js](https://github.com/sirosfoundation/wmp-js/network/dependencies) | SonarQube action — CI-only |
+| SonarSource/sonarqube-scan-action | 8.*.* | LGPL-3.0 | policy-override | [facetec-api](https://github.com/sirosfoundation/facetec-api/network/dependencies), [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies), [go-grc](https://github.com/sirosfoundation/go-grc/network/dependencies), [go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service/network/dependencies), [go-tokenauth](https://github.com/sirosfoundation/go-tokenauth/network/dependencies), [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend/network/dependencies), [go-wmp](https://github.com/sirosfoundation/go-wmp/network/dependencies), [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies), [wmp-js](https://github.com/sirosfoundation/wmp-js/network/dependencies) | SonarQube action — CI-only |
 | SonarSource/sonarqube-scan-action | 2f77a1ec69fb1d595b06f35ab27e97605bdef703 | LGPL-3.0 | policy-override | [go-invite-op](https://github.com/sirosfoundation/go-invite-op/network/dependencies), [mini-oidc](https://github.com/sirosfoundation/mini-oidc/network/dependencies), [r2ps-client](https://github.com/sirosfoundation/r2ps-client/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | SonarQube action — CI-only |
 | SonarSource/sonarqube-scan-action | 22918119ff8e1ca75a623e15c8296b6ea4fbe28f | LGPL-3.0 | policy-override | [go-spocp](https://github.com/sirosfoundation/go-spocp/network/dependencies), [goFF](https://github.com/sirosfoundation/goFF/network/dependencies), [wallet-companion](https://github.com/sirosfoundation/wallet-companion/network/dependencies) | SonarQube action — CI-only |
+| SonarSource/sonarqube-scan-action | 9.*.* | LGPL-3.0 | policy-override | [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies) | SonarQube action — CI-only |
 | SonarSource/sonarqube-scan-action | 5.*.* | LGPL-3.0 | policy-override | [registry-cli](https://github.com/sirosfoundation/registry-cli/network/dependencies) | SonarQube action — CI-only |
 | SonarSource/sonarqube-scan-action | 59202af334b4ba7b5db01b701b8e79f8b3bef0f4 | LGPL-3.0 | policy-override | [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies), [siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool/network/dependencies) | SonarQube action — CI-only |
 | SonarSource/sonarqube-scan-action | 70bad232163b09d998ea0707ee80c0ec80798c16 | LGPL-3.0 | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies), [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend/network/dependencies) | SonarQube action — CI-only |
@@ -424,13 +428,13 @@ enabling audit of the dependency graph.
 | Swatinem/rust-cache | f0d9c3887740aee45f6153b24b3a6b815192ec16 | Apache-2.0 | policy-override | [r2ps-client](https://github.com/sirosfoundation/r2ps-client/network/dependencies) | Rust cache action — CI-only |
 | Swatinem/rust-cache | e18b497796c12c097a38f9edb9d0641fb99eee32 | Apache-2.0 | policy-override | [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies) | Rust cache action — CI-only |
 | actions/attest-build-provenance | 4d101475d8b20a2381f78447822ac1eab6504dd8 | MIT | policy-override | [siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool/network/dependencies) | GitHub Actions — not in deliverable artifacts |
-| actions/cache | 4.*.* | MIT | policy-override | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies) | GitHub Actions — not in deliverable artifacts |
+| actions/cache | 4.*.* | MIT | policy-override | [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/cache | 55cc8345863c7cc4c66a329aec7e433d2d1c52a9 | MIT | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 7.*.* | MIT | policy-override | [browser-log](https://github.com/sirosfoundation/browser-log/network/dependencies), [dc-api](https://github.com/sirosfoundation/dc-api/network/dependencies), [facetec-api](https://github.com/sirosfoundation/facetec-api/network/dependencies), [g119612](https://github.com/sirosfoundation/g119612/network/dependencies), [go-cryptoutil](https://github.com/sirosfoundation/go-cryptoutil/network/dependencies), [go-grc](https://github.com/sirosfoundation/go-grc/network/dependencies), [go-r2ps-service](https://github.com/sirosfoundation/go-r2ps-service/network/dependencies), [go-tokenauth](https://github.com/sirosfoundation/go-tokenauth/network/dependencies), [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies), [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend/network/dependencies), [go-wmp](https://github.com/sirosfoundation/go-wmp/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies), [siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool/network/dependencies), [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend/network/dependencies), [wmp-js](https://github.com/sirosfoundation/wmp-js/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 6.*.* | MIT | policy-override | [dc-api](https://github.com/sirosfoundation/dc-api/network/dependencies), [go-spocp](https://github.com/sirosfoundation/go-spocp/network/dependencies), [goFF](https://github.com/sirosfoundation/goFF/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies), [siros-verifier-app](https://github.com/sirosfoundation/siros-verifier-app/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | de0fac2e4500dabe0009e67214ff5f5447ce83dd | MIT | policy-override | [g119612](https://github.com/sirosfoundation/g119612/network/dependencies), [registry-cli](https://github.com/sirosfoundation/registry-cli/network/dependencies) | GitHub Actions — not in deliverable artifacts |
-| actions/checkout | 4.*.* | MIT | policy-override | [go-invite-op](https://github.com/sirosfoundation/go-invite-op/network/dependencies), [go-spocp](https://github.com/sirosfoundation/go-spocp/network/dependencies), [goFF](https://github.com/sirosfoundation/goFF/network/dependencies), [goxmldsig](https://github.com/sirosfoundation/goxmldsig/network/dependencies), [r2ps-client](https://github.com/sirosfoundation/r2ps-client/network/dependencies), [registry-cli](https://github.com/sirosfoundation/registry-cli/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies), [siros-set](https://github.com/sirosfoundation/siros-set/network/dependencies), [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 | MIT | policy-override | [go-invite-op](https://github.com/sirosfoundation/go-invite-op/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies) | GitHub Actions — not in deliverable artifacts |
+| actions/checkout | 4.*.* | MIT | policy-override | [go-invite-op](https://github.com/sirosfoundation/go-invite-op/network/dependencies), [go-spocp](https://github.com/sirosfoundation/go-spocp/network/dependencies), [goFF](https://github.com/sirosfoundation/goFF/network/dependencies), [goxmldsig](https://github.com/sirosfoundation/goxmldsig/network/dependencies), [r2ps-client](https://github.com/sirosfoundation/r2ps-client/network/dependencies), [registry-cli](https://github.com/sirosfoundation/registry-cli/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies), [siros-set](https://github.com/sirosfoundation/siros-set/network/dependencies), [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 8ade135a41bc03ea155e62e844d188df1ea18608 | MIT | policy-override | [goxmldsig](https://github.com/sirosfoundation/goxmldsig/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 34e114876b0b11c390a56381ad16ebd13914f8d5 | MIT | policy-override | [mini-oidc](https://github.com/sirosfoundation/mini-oidc/network/dependencies), [r2ps-client](https://github.com/sirosfoundation/r2ps-client/network/dependencies), [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | GitHub Actions — not in deliverable artifacts |
 | actions/checkout | 3d3c42e5aac5ba805825da76410c181273ba90b1 | MIT | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies), [siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool/network/dependencies), [wallet-companion](https://github.com/sirosfoundation/wallet-companion/network/dependencies), [wallet-frontend](https://github.com/sirosfoundation/wallet-frontend/network/dependencies) | GitHub Actions — not in deliverable artifacts |
@@ -525,6 +529,7 @@ enabling audit of the dependency graph.
 | sirosfoundation/.github/actions/transifex-push | feat/transifex-workflows | BSD-2-Clause | policy-override | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies) | SIROS Foundation reusable workflows/actions |
 | sirosfoundation/mtcvctm | b137c8d2b2aa6a19c701ccbf3cd433b9729f6890 | BSD-2-Clause | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) | SIROS Foundation reusable workflows/actions |
 | sirosfoundation/siros-conformance/.github/actions/trigger-conformance | main | BSD-2-Clause | policy-override | [go-trust](https://github.com/sirosfoundation/go-trust/network/dependencies), [go-wallet-backend](https://github.com/sirosfoundation/go-wallet-backend/network/dependencies) | SIROS Foundation reusable workflows/actions |
+| sirosfoundation/siros-wallet-core/.github/workflows/zkp-go.yml | 53d8e48e841d02a02b34db6a6a918d0c891e38ca | BSD-2-Clause | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) | SIROS Foundation reusable workflows/actions |
 | softprops/action-gh-release | 3.*.* | MIT | policy-override | [go-spocp](https://github.com/sirosfoundation/go-spocp/network/dependencies), [siros-sdk-swift](https://github.com/sirosfoundation/siros-sdk-swift/network/dependencies) | Release actions — CI-only |
 | softprops/action-gh-release | 2.*.* | MIT | policy-override | [siros-sdk-kotlin](https://github.com/sirosfoundation/siros-sdk-kotlin/network/dependencies) | Release actions — CI-only |
 | softprops/action-gh-release | 88b783939ccdbabad21b9a37510aed7fad5f2e60 | MIT | policy-override | [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) | Release actions — CI-only |
@@ -538,6 +543,6 @@ enabling audit of the dependency graph.
 | github.com/opencontainers/go-digest | v1.0.0 | Apache-2.0 AND CC-BY-SA-4.0 | sbom | [siros-status-service](https://github.com/sirosfoundation/siros-status-service/network/dependencies), [siros-vc](https://github.com/sirosfoundation/siros-vc/network/dependencies) |  |
 
 
-_Last updated: 2026-12-21T06:45:14Z_
+_Last updated: 2026-12-22T06:38:50Z_
 
 _License policy: [sirosfoundation/compliance](https://github.com/sirosfoundation/compliance/blob/main/catalog/technical/license-policy.yaml)_
