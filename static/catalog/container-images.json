@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T06:23:42Z",
+  "generated": "2026-12-28T14:10:32Z",
   "images": [
     {
       "image": "ghcr.io/sirosfoundation/go-trust",
@@ -1720,6 +1720,9 @@
       "image": "ghcr.io/sirosfoundation/facetec-api",
       "repo": "sirosfoundation/facetec-api",
       "tags": [
+        "441471b",
+        "e2583fa",
+        "92d8bf9",
         "0.17",
         "0.17.0",
         "967e85e",
